@@ -1,0 +1,186 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Zelia Phiri</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Tahoma, sans-serif;
+    }
+
+    body{
+      background:#fff5f7;
+      color:#333;
+    }
+
+    header{
+      background:#ff4f81;
+      padding:20px 0;
+    }
+
+    nav{
+      width:90%;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:30px;
+      font-weight:bold;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin-left:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+    }
+
+    .about{
+      width:90%;
+      max-width:1100px;
+      margin:60px auto;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+      align-items:center;
+    }
+
+    .about img{
+      width:100%;
+      border-radius:20px;
+      box-shadow:0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .content{
+      background:white;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 0 20px rgba(0,0,0,0.08);
+    }
+
+    h2{
+      color:#ff4f81;
+      margin-bottom:20px;
+      font-size:40px;
+    }
+
+    p{
+      line-height:1.9;
+      margin-bottom:15px;
+    }
+
+    button{
+      margin-top:15px;
+      padding:12px 24px;
+      border:none;
+      background:#ff4f81;
+      color:white;
+      border-radius:30px;
+      cursor:pointer;
+    }
+
+    #skills{
+      margin-top:20px;
+      display:none;
+    }
+
+    #skills li{
+      margin:10px 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1 class="logo">Zelia Phiri</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="about">
+
+  <div>
+    <img
+      src="https://image2.slideserve.com/4837906/physical-security-survey-and-assessment21-l.jpg"
+      alt="Zelia Phiri"
+    >
+  </div>
+
+  <div class="content">
+
+    <h2>About Me</h2>
+
+    <p>
+      My name is Zelia Phiri. I am passionate about learning
+      new technologies and improving my creative skills.
+    </p>
+
+    <p>
+      I enjoy website design, digital innovation, and working
+      on projects that inspire growth and creativity.
+    </p>
+
+    <p>
+      My dream is to become a successful software developer
+      and contribute to impactful digital solutions.
+    </p>
+
+    <button id="skillBtn">
+      Show Skills
+    </button>
+
+    <ul id="skills">
+      <li>HTML & CSS</li>
+      <li>JavaScript</li>
+      <li>Vulnerability Assessment</li>
+      <li>Data Recovery</li>
+    </ul>
+
+  </div>
+
+</section>
+
+<script>
+  const skillBtn =
+  document.getElementById("skillBtn");
+
+  skillBtn.addEventListener("click",
+  function(){
+
+    const skills =
+    document.getElementById("skills");
+
+    if(skills.style.display === "block"){
+      skills.style.display = "none";
+    } else {
+      skills.style.display = "block";
+    }
+
+  });
+</script>
+
+</body>
+</html>

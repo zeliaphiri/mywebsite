@@ -1,0 +1,175 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Zelia Phiri</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Tahoma, sans-serif;
+    }
+
+    body{
+      background:
+      linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)),
+      url('https://image2.slideserve.com/4837906/physical-security-survey-and-assessment21-l.jpg');
+      background-size:cover;
+      color:#333;
+    }
+
+    header{
+      background:#ff4f81;
+      padding:20px 0;
+    }
+
+    nav{
+      width:90%;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      color:white;
+      font-size:30px;
+      font-weight:bold;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+    }
+
+    nav ul li{
+      margin-left:25px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+    }
+
+    .contact-box{
+      width:90%;
+      max-width:700px;
+      margin:70px auto;
+      background:white;
+      padding:50px;
+      border-radius:20px;
+      box-shadow:0 0 25px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    h2{
+      color:#ff4f81;
+      margin-bottom:25px;
+      font-size:40px;
+    }
+
+    input,
+    textarea{
+      width:100%;
+      padding:15px;
+      margin:12px 0;
+      border:1px solid #ddd;
+      border-radius:10px;
+      font-size:16px;
+    }
+
+    button{
+      width:100%;
+      padding:15px;
+      border:none;
+      border-radius:30px;
+      background:#ff4f81;
+      color:white;
+      font-size:17px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#e63b6d;
+    }
+
+    #response{
+      margin-top:20px;
+      color:#ff4f81;
+      font-weight:bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1 class="logo">Zelia Phiri</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="contact-box">
+
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+
+    <input
+      type="text"
+      placeholder="Enter your name"
+      required
+    >
+
+    <input
+      type="email"
+      placeholder="Enter your email"
+      required
+    >
+
+    <textarea
+      rows="6"
+      placeholder="Write your message"
+      required
+    ></textarea>
+
+    <button type="submit">
+      Send Message
+    </button>
+
+  </form>
+
+  <p id="response"></p>
+
+</section>
+
+<script>
+  const contactForm =
+  document.getElementById("contactForm");
+
+  contactForm.addEventListener("submit",
+  function(e){
+
+    e.preventDefault();
+
+    document.getElementById("response")
+    .textContent =
+    "Thank you for contacting Zelia Phiri.";
+
+    contactForm.reset();
+
+  });
+</script>
+
+</body>
+</html>
